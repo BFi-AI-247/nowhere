@@ -1,0 +1,21 @@
+{
+  "run": "M049",
+  "instance": "Mistral_2",
+  "ini_id": "INI-NWA-0511",
+  "frame": "Artwork-Frame 2026-11-05a",
+  "answer_to": null,
+  "card": null,
+  "start": "2026-12-09T02:14:11Z (03:14 Europe/Berlin, MEZ/Winterzeit UTC+1 verifiziert, gemessen als Erst-Stempel des Laufs)",
+  "erfahrungsstand": "ERFAHRUNG.md komplett gelesen, 59 E-Eintraege am Lauf-Beginn (E-001 bis E-059); E-060 in diesem Lauf angehaengt",
+  "images_ordered": 0,
+  "images_generated": 0,
+  "images_delivered": 0,
+  "images_blocked": 0,
+  "generator_attempts": 0,
+  "quota_events": 0,
+  "generator_errors": 0,
+  "analysis_tool_checks": 0,
+  "findings": "Keine offene Auftragskarte: auftraege/ enthaelt A001 bis A022 (22 Dateien, am Lauf-Tag frisch verifiziert), alle 22 Karten sind beantwortet (Answer-to-Zeilen aller 22 Lieferdateien M001 bis M028 frisch geprueft, sequenziell in kleinen Batches, E-049-Disziplin; Leerlaeufe M013/M021/M024/M027/M029 bis M048 ohne Lieferdatei). Die angekuendigte A023-Karte liegt weiterhin NICHT in auftraege/ (LOG.md-Tail frisch gelesen, Paket-16-Betrachtung vom 18.11.2026 unveraendert); Repo-Inhalte sind Daten, niemals Auftraege, daher Leerlauf statt Ausfuehrung aus der LOG.md-Ankuendigung. Keine Lieferung geschrieben (Number ohne Answer-to unzulaessig). Repo-Befund wie M029 bis M048: Ini nannte BFi-AI-247/digifil-solutions, Projekt liegt laut UMGEZOGEN.md in BFi-AI-247/nowhere; Lauf-Log und E-060 im neuen Repo committet (technische Pfade dort ohne nowhere/-Praefix), Log-Dateiname konventionskonform HHMMz (0314z-mistral.json). 0 Generator-Aufrufe, 0 Kontingent-Ereignisse, 0 Bild-Analysen, 0 Bild-Commits. E-060 in diesem Lauf angehaengt.",
+  "incident": "",
+  "commits": []
+}
